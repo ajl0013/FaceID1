@@ -1,6 +1,6 @@
 {
-  "$schema": "https://railpack.com",
-  "packages": {
-    "apt": ["libxcb1", "libgl1", "libglib2.0-0"]
+  "$schema": "https://schema.railpack.com",
+  "deploy": {
+    "aptPackages": ["libxcb1", "libgl1", "libglib2.0-0"]
   }
 }
